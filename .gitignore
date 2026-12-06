@@ -1,0 +1,12 @@
+x64/
+Debug/
+Release/
+.vs/
+*.obj
+*.pdb
+*.exe
+*.idb
+*.ilk
+*.tlog
+*.log
+*.user
